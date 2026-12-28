@@ -21,5 +21,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Deploying on the machine
-        run: ehco "Deploying the code"
+        run: echo "Deploying the code"
       
